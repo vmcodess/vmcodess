@@ -14,8 +14,8 @@ A painter breaking into IT/Cybersecurity. Do you have any break in tools I could
 
 <div align="left">
 
-- 🌱 I'm currently learning **about Information Technology through CareerCourse. Currently studying for the exam!**
-
+- 🌱 ~~I'm currently learning **about Information Technology through CareerCourse. Currently studying for the exam!**~~ (passed the exam). Currently studying for my CCNA.
+- 🌱 Currently studying for my CCNA.
 </div>
 
 ## 🚀 Projects
